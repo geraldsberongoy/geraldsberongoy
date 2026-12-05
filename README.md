@@ -25,7 +25,7 @@
 - I build web apps end to end: React / Next.js on the front, FastAPI / Node on the back.
 - Currently deep in **TypeScript**, **Next.js**, and **Web3 on Stellar / Soroban**.
 - I like projects that ship to real users, especially tools for student orgs and campus communities.
-- Reach me at **geraldberongoy04@gmail.com** - open to collaboration and internships.
+- Reach me at [**geraldberongoy04@gmail.com**](mailto:geraldberongoy04@gmail.com) — open to collaboration and internships.
 
 ---
 
