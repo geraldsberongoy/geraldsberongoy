@@ -5,7 +5,7 @@
 **Software Engineer | Computer Engineering Student**
 
 <a href="https://www.linkedin.com/in/geraldberongoy/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=3776AB&center=true&vCenter=true&width=560&lines=Software+Engineer;Computer+Engineering+%40+PUP;I+build+things+for+student+communities" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=3776AB&center=true&vCenter=true&width=560&lines=Software+Engineer;Computer+Engineering+%40+PUP;I+build+things+for+student+communities" alt="Software Engineer, Computer Engineering at PUP. I build things for student communities" />
 </a>
 
 <br />
